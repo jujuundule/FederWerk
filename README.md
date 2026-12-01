@@ -2,7 +2,7 @@
 
 **Die smarte App für eine neue Generation der Hühnerhaltung**
 
-Die smarte Stall-App für Hühnerhalter: Eier tracken, Tiere und Stämme verwalten, Brut und Impfungen dokumentieren, Pflichten automatisch erfüllen, mit anderen Haltern vernetzen.
+Eier tracken, Tiere und Stämme verwalten, Brut und Impfungen dokumentieren, Pflichten automatisch erfüllen, mit anderen Haltern vernetzen.
 
 ## Team
 
