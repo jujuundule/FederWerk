@@ -1,6 +1,6 @@
 # Federwerk
 
-**Smarte Hühnerhaltung für die neue Generation der Selbstversorger.**
+**Die smarte App für eine neue Generation der Hühnerhaltung**
 
 Die smarte Stall-App für Hühnerhalter: Eier tracken, Tiere und Stämme verwalten, Brut und Impfungen dokumentieren, Pflichten automatisch erfüllen, mit anderen Haltern vernetzen.
 
